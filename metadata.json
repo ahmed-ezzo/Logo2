@@ -1,0 +1,5 @@
+{
+  "name": "LogoForge AI",
+  "description": "An intelligent logo design website using Google AI (Gemini + Imagen) to generate 4 professional logo options inspired by global brand styles. Supports Arabic and English.",
+  "requestFramePermissions": []
+}
